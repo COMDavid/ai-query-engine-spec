@@ -1,0 +1,58 @@
+site_name: AI Query Engine Specification
+site_description: Architecture specification for a domain-specific AI query engine for autonomous driving data.
+repo_url: https://github.com/COMDavid/ai-query-engine-spec
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/README.md
+      - Preface: architecture/00-preface.md
+      - Introduction: architecture/01-introduction.md
+      - System Overview: architecture/02-system-overview.md
+      - Query Model: architecture/03-query-model.md
+      - Logical Plan: architecture/04-logical-plan.md
+      - Query Optimizer: architecture/05-query-optimizer.md
+      - Physical Plan: architecture/06-physical-plan.md
+      - Execution Model: architecture/07-execution-model.md
+      - Executors: architecture/08-executors.md
+      - Arrow Compute: architecture/09-arrow-compute.md
+      - Storage Adapter: architecture/10-storage-adapter.md
+      - Ranking: architecture/11-ranking.md
+      - Hydration: architecture/12-hydration.md
+      - Plugin System: architecture/13-plugin-system.md
+      - Observability: architecture/14-observability.md
+      - Performance: architecture/15-performance.md
+      - Deployment: architecture/16-deployment.md
+      - Future Evolution: architecture/17-future-evolution.md
+  - ADR:
+      - Overview: adr/README.md
+      - Template: adr/template.md
+      - ADR-0001: adr/ADR-0001-canonical-query-model.md
+  - Reference:
+      - Overview: reference/README.md
+      - GraphQL: reference/graphql.md
+      - SearchRequest: reference/search-request.md
+      - Planner API: reference/planner-api.md
+      - Executor API: reference/executor-api.md
+  - Examples:
+      - Overview: examples/README.md
+      - Rainy Scene Search: examples/rainy-scene-search.md
+      - Hybrid Search: examples/hybrid-search.md
+      - Vector Search: examples/vector-search.md
+  - Glossary: glossary.md
+  - Style Guide: style-guide.md
